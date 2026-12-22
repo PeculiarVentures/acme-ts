@@ -46,8 +46,8 @@
     "@peculiar/acme-express": "^2.0.0",
     "@peculiar/acme-protocol": "^2.0.0",
     "@peculiar/acme-server": "^2.0.0",
-    "@peculiar/asn1-x509": "^3.0.0",
-    "@peculiar/utils": "^4.1.0",
+    "@peculiar/asn1-x509": "^3.1.1",
+    "@peculiar/utils": "^4.1.1",
     "express": "^4.22.3"
   },
   "peerDependencies": {
