@@ -45,9 +45,9 @@
     "@peculiar/acme-data": "^2.0.0",
     "@peculiar/acme-server": "^2.0.0",
     "@types/cors": "^2.8.19",
-    "@types/express": "^4.17.25",
+    "@types/express": "^5.0.6",
     "cors": "^2.8.6",
-    "express": "^4.22.3"
+    "express": "^5.3.0"
   },
   "peerDependencies": {
     "tsyringe": "^4.10.0"
