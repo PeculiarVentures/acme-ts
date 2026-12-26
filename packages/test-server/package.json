@@ -27,7 +27,7 @@
     "@peculiar/acme-express": "^2.0.0",
     "@peculiar/acme-protocol": "^2.0.0",
     "@peculiar/acme-server": "^2.0.0",
-    "@peculiar/utils": "^4.1.1",
+    "@peculiar/utils": "^4.1.2",
     "@peculiar/webcrypto": "^2.0.0",
     "@peculiar/x509": "^3.1.0",
     "@types/express": "^4.17.25",

@@ -44,6 +44,6 @@
     "@peculiar/acme-core": "^2.0.0",
     "@peculiar/acme-protocol": "^2.0.0",
     "@peculiar/jose": "^2.0.0",
-    "@peculiar/utils": "^4.1.1"
+    "@peculiar/utils": "^4.1.2"
   }
 }

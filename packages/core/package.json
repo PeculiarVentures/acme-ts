@@ -45,7 +45,7 @@
   "homepage": "https://github.com/PeculiarVentures/acme-ts/tree/master/packages/core#readme",
   "dependencies": {
     "@peculiar/acme-protocol": "^2.0.0",
-    "@peculiar/utils": "^4.1.1",
+    "@peculiar/utils": "^4.1.2",
     "reflect-metadata": "^0.2.2"
   },
   "peerDependencies": {
