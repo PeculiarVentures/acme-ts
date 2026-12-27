@@ -593,6 +593,7 @@ export class ApiClient extends BaseClient {
       {
         protected: {
           kid,
+          url: this.directory.newAccount, // must be the same as in the outer JWS (RFC 8555, section 7.3.4)
         },
         payload: jwk,
       },
